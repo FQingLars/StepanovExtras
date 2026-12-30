@@ -1,0 +1,19 @@
+[project]
+name = "stepanov-extras"
+version = "0.1.0"
+description = "Шесть учебных задач по Python: обработка изображений, цепной код, 1NN, Хаф, Naive Bayes и Радон"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy",
+    "scipy",
+    "scikit-learn",
+    "matplotlib",
+    "pandas",
+    "jupyterlab",
+    "nbconvert",
+    "ipykernel",
+]
+
+[tool.uv]
+package = false
