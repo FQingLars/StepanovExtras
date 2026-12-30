@@ -26,7 +26,7 @@
 | Цепной код Фримена | Синтетические фигуры + Digits | Квадрат, буква «Г», круг генерируются в коде; для реального примера берутся цифры `0` и `8` из `load_digits()`. | Фигуры создаются `numpy`, цифры — `load_digits()`. |
 | 1NN | Iris (ирисы Фишера) | 150 цветков, 3 класса по 50 примеров, 4 признака. Мы берём длину и ширину лепестка — получается задача на плоскости. Встроен в `scikit-learn`. | `load_iris()` — без интернета. |
 | Преобразование Хафа | Синтетическое изображение | `200 × 200`, 4 прямые с известными `(theta, rho)` и 350 случайных шумовых точек. | Генерируется кодом ноутбука. |
-| Наивный Байес | SMS Spam Collection (UCI) | 5572 английских SMS: 4825 `ham` и 747 `spam`. | Ноутбук скачивает ZIP с UCI, распаковывает в `data/` и читает через `pandas`. |
+| Наивный Байес | SMS Spam Collection (UCI) | 5574 английских SMS: 4827 `ham` и 747 `spam`. | Ноутбук скачивает ZIP с UCI, распаковывает в `data/` и читает через `pandas`. |
 | Преобразование Радона | Синтетический фантом | Изображение `128 × 128` из эллипсов, похожее на упрощённый медицинский снимок. | Генерируется кодом ноутбука. |
 
 Подробное описание каждого датасета (что за данные, сколько примеров, почему подходят) находится в README соответствующей папки и в первых markdown-ячейках ноутбука.
@@ -58,6 +58,19 @@ uv run jupyter nbconvert --to notebook --execute --inplace 05_naive_bayes_spam/n
 uv run jupyter nbconvert --to notebook --execute --inplace 06_radon_transform/radon_transform.ipynb
 ```
 
+## Короткие скрипты для терминала
+
+Для каждого задания рядом с ноутбуком лежит короткий текстовый скрипт `*_short.py` примерно на 20–30 строк. Он решает ту же задачу без графики и печатает результат в терминал:
+
+| Задание | Скрипт | Запуск |
+|---|---|---|
+| Otsu | [`01_otsu/otsu_short.py`](01_otsu/otsu_short.py) | `uv run python 01_otsu/otsu_short.py` |
+| Цепной код Фримена | [`02_freeman_chain_code/freeman_chain_code_short.py`](02_freeman_chain_code/freeman_chain_code_short.py) | `uv run python 02_freeman_chain_code/freeman_chain_code_short.py` |
+| 1NN | [`03_1nn_2d/1nn_2d_short.py`](03_1nn_2d/1nn_2d_short.py) | `uv run python 03_1nn_2d/1nn_2d_short.py` |
+| Преобразование Хафа | [`04_hough_transform/hough_transform_short.py`](04_hough_transform/hough_transform_short.py) | `uv run python 04_hough_transform/hough_transform_short.py` |
+| Наивный Байес | [`05_naive_bayes_spam/naive_bayes_spam_short.py`](05_naive_bayes_spam/naive_bayes_spam_short.py) | `uv run python 05_naive_bayes_spam/naive_bayes_spam_short.py` |
+| Преобразование Радона | [`06_radon_transform/radon_transform_short.py`](06_radon_transform/radon_transform_short.py) | `uv run python 06_radon_transform/radon_transform_short.py` |
+
 ## Зависимости
 
 Все библиотеки лёгкие и перечислены в `pyproject.toml`:
@@ -82,22 +95,28 @@ uv run jupyter nbconvert --to notebook --execute --inplace 06_radon_transform/ra
 ├── .gitignore
 ├── 01_otsu/
 │   ├── README.md
-│   └── otsu.ipynb
+│   ├── otsu.ipynb
+│   └── otsu_short.py
 ├── 02_freeman_chain_code/
 │   ├── README.md
-│   └── freeman_chain_code.ipynb
+│   ├── freeman_chain_code.ipynb
+│   └── freeman_chain_code_short.py
 ├── 03_1nn_2d/
 │   ├── README.md
-│   └── 1nn_2d.ipynb
+│   ├── 1nn_2d.ipynb
+│   └── 1nn_2d_short.py
 ├── 04_hough_transform/
 │   ├── README.md
-│   └── hough_transform.ipynb
+│   ├── hough_transform.ipynb
+│   └── hough_transform_short.py
 ├── 05_naive_bayes_spam/
 │   ├── README.md
-│   └── naive_bayes_spam.ipynb
+│   ├── naive_bayes_spam.ipynb
+│   └── naive_bayes_spam_short.py
 └── 06_radon_transform/
     ├── README.md
-    └── radon_transform.ipynb
+    ├── radon_transform.ipynb
+    └── radon_transform_short.py
 ```
 
 ## Как читать материалы
